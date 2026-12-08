@@ -1,0 +1,162 @@
+[
+  {
+    "input": "data\\BG_00.png",
+    "mode": "cad-only",
+    "input_sha256": "e99f2690fe67cdc9726b598b030c4780d5f588b90dc3461c62e72724270cf57c",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Needs review": 12,
+      "Missing candidate": 18,
+      "Present": 2
+    },
+    "review_rate": 0.375,
+    "decision_coverage": 0.625,
+    "engine_seconds": 16.855,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.537; verify overlay and depth parallax",
+    "total_seconds": 23.09
+  },
+  {
+    "input": "data\\BG_00.png",
+    "mode": "photo-reference-assumption",
+    "input_sha256": "e99f2690fe67cdc9726b598b030c4780d5f588b90dc3461c62e72724270cf57c",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Present": 24,
+      "Needs review": 8
+    },
+    "review_rate": 0.25,
+    "decision_coverage": 0.75,
+    "engine_seconds": 16.78,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.537; verify overlay and depth parallax; query: User asserted; verify overlay",
+    "total_seconds": 1206.778
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "mode": "cad-only",
+    "input_sha256": "c43df0f9deca8d2c09ec0314fb4b44efb1b5a71d474a1c9d40032b6d8f96f30e",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Needs review": 8,
+      "Missing candidate": 22,
+      "Present": 2
+    },
+    "review_rate": 0.25,
+    "decision_coverage": 0.75,
+    "engine_seconds": 17.341,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.564; verify overlay and depth parallax",
+    "total_seconds": 23.812
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "mode": "photo-reference-assumption",
+    "input_sha256": "c43df0f9deca8d2c09ec0314fb4b44efb1b5a71d474a1c9d40032b6d8f96f30e",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Present": 19,
+      "Needs review": 11,
+      "Missing candidate": 2
+    },
+    "review_rate": 0.34375,
+    "decision_coverage": 0.65625,
+    "engine_seconds": 18.881,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.537; verify overlay and depth parallax; query: 4968/4970 inlier matches; verify overlay",
+    "total_seconds": 25.668
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "mode": "cad-only",
+    "input_sha256": "cfecbe27794020c509734ad308d214a5a976b2fedaddeab771a7efef1b4e4147",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Needs review": 11,
+      "Missing candidate": 20,
+      "Present": 1
+    },
+    "review_rate": 0.34375,
+    "decision_coverage": 0.65625,
+    "engine_seconds": 14.335,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.518; verify overlay and depth parallax",
+    "total_seconds": 20.867
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "mode": "photo-reference-assumption",
+    "input_sha256": "cfecbe27794020c509734ad308d214a5a976b2fedaddeab771a7efef1b4e4147",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Present": 19,
+      "Needs review": 12,
+      "Missing candidate": 1
+    },
+    "review_rate": 0.375,
+    "decision_coverage": 0.625,
+    "engine_seconds": 18.807,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.537; verify overlay and depth parallax; query: 4968/4992 inlier matches; verify overlay",
+    "total_seconds": 25.801
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "mode": "cad-only",
+    "input_sha256": "d888575f897dd2a0f1a136a4a3b3d140a2023b576344d2f8d7da1515bf32aaa2",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Needs review": 13,
+      "Missing candidate": 17,
+      "Present": 2
+    },
+    "review_rate": 0.40625,
+    "decision_coverage": 0.59375,
+    "engine_seconds": 14.785,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.534; verify overlay and depth parallax",
+    "total_seconds": 21.271
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "mode": "photo-reference-assumption",
+    "input_sha256": "d888575f897dd2a0f1a136a4a3b3d140a2023b576344d2f8d7da1515bf32aaa2",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Present": 23,
+      "Needs review": 9
+    },
+    "review_rate": 0.28125,
+    "decision_coverage": 0.71875,
+    "engine_seconds": 19.892,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.537; verify overlay and depth parallax; query: 4981/4981 inlier matches; verify overlay",
+    "total_seconds": 26.557
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "mode": "cad-only",
+    "input_sha256": "383c3b0207499c36a3c77b0fe973120a9db72e64c63f7ad4c9254a3e402e7b99",
+    "success": true,
+    "parts": 32,
+    "counts": {
+      "Needs review": 22,
+      "Missing candidate": 6,
+      "Present": 4
+    },
+    "review_rate": 0.6875,
+    "decision_coverage": 0.3125,
+    "engine_seconds": 7.43,
+    "export_integrity": "passed",
+    "alignment": "Local edge ECC correlation 0.472; verify overlay and depth parallax",
+    "total_seconds": 11.037
+  }
+]

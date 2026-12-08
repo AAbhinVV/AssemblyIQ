@@ -1,0 +1,287 @@
+{
+  "parts": [
+    {
+      "part": "side_cover [stencil 1]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1911,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "box [stencil 2]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 15133,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "slanted_plate [stencil 3]",
+      "status": "Needs review",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 13,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "small_washer_2 [stencil 4]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 45,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "small_washer_1 [stencil 5]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 78,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "large_washer_5 [stencil 6]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 421,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "large_washer_4 [stencil 7]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 548,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "large_washer_3 [stencil 8]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 348,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "large_washer_2 [stencil 9]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 463,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "large_washer_1 [stencil 10]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 641,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M10_nuts_5 [stencil 11]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 0,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "M10_nuts_4 [stencil 12]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 32,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M10_nuts_3 [stencil 13]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 39,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M10_nuts_2 [stencil 14]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 44,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M10_nuts_1 [stencil 15]",
+      "status": "Needs review",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 5,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "M8_nuts_3 [stencil 16]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 163,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M8_nuts_6 [stencil 17]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 55,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M8_nuts_5 [stencil 18]",
+      "status": "Needs review",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 13,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "M8_nuts_4 [stencil 19]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 18,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M8_nuts_1 [stencil 20]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 52,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M8_nuts_2 [stencil 21]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 36,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 808,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1361,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1379,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1131,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 934,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 295,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 0,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+      "status": "Present",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 479,
+      "reason": "Strong internal edge correspondence"
+    }
+  ],
+  "alignment": {
+    "method": "Confirmed complete photo reference + Local affine edge registration",
+    "quality": "Local edge ECC correlation 0.537; verify overlay and depth parallax; query: User asserted; verify overlay",
+    "photo_to_cad": [
+      [
+        0.9934056229014537,
+        3.097733136329651e-06,
+        15.182085741044403
+      ],
+      [
+        0.005593997587231049,
+        0.9912030779926668,
+        1.9836251101497455
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "runtime_seconds": 16.78,
+  "thresholds": {
+    "missing": 0.22,
+    "present": 0.62,
+    "tolerance": 4
+  }
+}

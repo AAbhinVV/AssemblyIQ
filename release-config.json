@@ -1,0 +1,11 @@
+{
+  "processing_version": "2.0-shape",
+  "missing_threshold": 0.20,
+  "present_threshold": 0.45,
+  "edge_tolerance_original_pixels": 4,
+  "processing_max_width": 1600,
+  "local_search": "2 percent of component width, maximum 12 processing pixels",
+  "selection": "Selected after original, TestImage and TestImage2 development runs; no threshold tuning on TestImage3 or TestCase2 results",
+  "labels": "Provisional agent visual review; all images had previously been viewed, so no untouched independent holdout exists",
+  "performance_change": "Mask cleanup normalized to 1600 pixels after development; validate results for this implementation on all inputs"
+}

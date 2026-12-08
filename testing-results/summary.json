@@ -1,0 +1,26 @@
+{
+  "cad-only": {
+    "runs": 5,
+    "successful": 5,
+    "export_checks_passed": 5,
+    "median_engine_seconds": 14.785,
+    "total_predictions": 160,
+    "total_counts": {
+      "Needs review": 66,
+      "Missing candidate": 83,
+      "Present": 11
+    }
+  },
+  "photo-reference-assumption": {
+    "runs": 4,
+    "successful": 4,
+    "export_checks_passed": 4,
+    "median_engine_seconds": 18.844,
+    "total_predictions": 128,
+    "total_counts": {
+      "Present": 85,
+      "Needs review": 40,
+      "Missing candidate": 3
+    }
+  }
+}

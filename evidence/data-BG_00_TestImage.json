@@ -1,0 +1,289 @@
+{
+  "parts": [
+    {
+      "part": "side_cover [stencil 1]",
+      "status": "Needs review",
+      "evidence_score": 0.5299,
+      "coverage": 1.0,
+      "expected_edge_pixels": 6133,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "box [stencil 2]",
+      "status": "Needs review",
+      "evidence_score": 0.4821,
+      "coverage": 1.0,
+      "expected_edge_pixels": 17325,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "slanted_plate [stencil 3]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0695,
+      "coverage": 1.0,
+      "expected_edge_pixels": 374,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "small_washer_2 [stencil 4]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0015,
+      "coverage": 1.0,
+      "expected_edge_pixels": 678,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "small_washer_1 [stencil 5]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1931,
+      "coverage": 1.0,
+      "expected_edge_pixels": 233,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "large_washer_5 [stencil 6]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0506,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1146,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "large_washer_4 [stencil 7]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0449,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1291,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "large_washer_3 [stencil 8]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1501,
+      "coverage": 1.0,
+      "expected_edge_pixels": 673,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "large_washer_2 [stencil 9]",
+      "status": "Missing candidate",
+      "evidence_score": 0.07,
+      "coverage": 1.0,
+      "expected_edge_pixels": 714,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "large_washer_1 [stencil 10]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 922,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M10_nuts_5 [stencil 11]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0261,
+      "coverage": 1.0,
+      "expected_edge_pixels": 460,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M10_nuts_4 [stencil 12]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1051,
+      "coverage": 1.0,
+      "expected_edge_pixels": 257,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M10_nuts_3 [stencil 13]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0439,
+      "coverage": 1.0,
+      "expected_edge_pixels": 319,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M10_nuts_2 [stencil 14]",
+      "status": "Present",
+      "evidence_score": 0.7121,
+      "coverage": 1.0,
+      "expected_edge_pixels": 132,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "M10_nuts_1 [stencil 15]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 57,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_3 [stencil 16]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0873,
+      "coverage": 1.0,
+      "expected_edge_pixels": 790,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_6 [stencil 17]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1019,
+      "coverage": 1.0,
+      "expected_edge_pixels": 363,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_5 [stencil 18]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0488,
+      "coverage": 1.0,
+      "expected_edge_pixels": 123,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_4 [stencil 19]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 172,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_1 [stencil 20]",
+      "status": "Missing candidate",
+      "evidence_score": 0.097,
+      "coverage": 1.0,
+      "expected_edge_pixels": 670,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "M8_nuts_2 [stencil 21]",
+      "status": "Needs review",
+      "evidence_score": 0.2679,
+      "coverage": 1.0,
+      "expected_edge_pixels": 209,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0552,
+      "coverage": 1.0,
+      "expected_edge_pixels": 489,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1127,
+      "coverage": 1.0,
+      "expected_edge_pixels": 781,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0422,
+      "coverage": 1.0,
+      "expected_edge_pixels": 996,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+      "status": "Missing candidate",
+      "evidence_score": 0.0979,
+      "coverage": 1.0,
+      "expected_edge_pixels": 919,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1687,
+      "coverage": 1.0,
+      "expected_edge_pixels": 812,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+      "status": "Needs review",
+      "evidence_score": 0.5392,
+      "coverage": 1.0,
+      "expected_edge_pixels": 306,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 12,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+      "status": "Present",
+      "evidence_score": 0.6287,
+      "coverage": 1.0,
+      "expected_edge_pixels": 641,
+      "reason": "Strong internal edge correspondence"
+    }
+  ],
+  "alignment": {
+    "method": "Local affine edge registration",
+    "quality": "Local edge ECC correlation 0.564; verify overlay and depth parallax",
+    "photo_to_cad": [
+      [
+        0.9930374616390443,
+        7.659671133443223e-05,
+        15.760286445644175
+      ],
+      [
+        0.006831970894363126,
+        0.9914983519964725,
+        -0.4581582962802794
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "runtime_seconds": 9.713,
+  "thresholds": {
+    "missing": 0.22,
+    "present": 0.62,
+    "tolerance": 4
+  },
+  "registration_assumption": "Automatic registration; visual confirmation required",
+  "input": "data\\BG_00_TestImage.png"
+}

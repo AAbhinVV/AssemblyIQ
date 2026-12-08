@@ -1,0 +1,40 @@
+AssemblyIQ v2 improvement release
+
+IMPLEMENTED
+Stencil noise filtering and explicit visibility; oriented component-shape evidence; bounded local matching; processing normalization; smaller feature images; improved diagnostics and evidence crops; registration blend; interactive point selection and persistence; independent landmark validation fields; SQLite review/history; versioned report identity; stale-result protection; cached decoding and exports; provisional visual annotation sheets/labels; baseline comparison; reproducible release evaluation and repeatability checks.
+
+MEASURED RESULTS
+The five supplied photos contain 160 listed part instances. Provisional visual labels identify 63 observable, 96 unobservable and 1 ambiguous instance. The same agent annotated and developed the detector. No employer-provided truth or untouched holdout exists. Root edited variants share a capture.
+
+                         Baseline     v2
+True missing alerts          2         2
+False missing alerts        35         0
+Missing instances missed     2         2
+Missing precision           5.4%      100% (2 of 2 alerts)
+Missing recall             50.0%      50% (2 of 4 omissions)
+Missing F1                  9.8%      66.7%
+False missing / present    35/59        0/59
+
+V2 review on labeled observable instances: 11/63 = 17.46%; decision coverage 82.54%. Unobservable and ambiguous annotations are excluded from those denominators and counted explicitly. Total displayed review counts can include ambiguous labels and therefore differ from the metric denominator.
+
+PER-IMAGE V2 COUNTS (present / missing candidate / review / unobservable)
+Original BG_00.png:         13 / 0 / 1 / 18
+BG_00_TestImage.png:        10 / 2 / 2 / 18
+BG_00_TestImage2.png:       12 / 0 / 2 / 18
+BG_00_TestImage3.png:       11 / 0 / 3 / 18
+TestCase2/BG_00.png:         4 / 0 / 4 / 24
+
+THRESHOLD SELECTION
+The 0.20 missing / 0.45 present thresholds were fixed after original, TestImage and TestImage2 development runs. TestImage3 and TestCase2 were then evaluated without threshold tuning. All images had been viewed before: the latter cases are regression/second-scene checks, not an untouched blind holdout. Subsequent mask normalization for speed changed some review decisions, and all five inputs were re-evaluated. The complete-photo-reference mode was not used for these v2 accuracy figures.
+
+TESTING AND PERFORMANCE
+14 automated tests are included; see VALIDATION.txt and fresh-install-validation.txt for executed results. Checks include missing/present synthetic components, perspective registration with known transforms, sparse reference features, mask/mapping validation, out-of-frame review, noisy stencil removal, low contrast, persistence/export separation, metric exclusions, UI execution, stale-result hiding and independent-landmark error gating.
+
+Fresh browser restart confirmed the CAD-only removal example displays 10 present, 2 missing candidates, 2 review and 18 unobservable, and the manual point-selection panel mounts. A stale imported module initially caused a UI error during source upgrade; restarting the server resolved it and an explicit version guard now requests restart if it recurs.
+
+Median engine time across the five current dataset inputs: 3.444 seconds. Three repeated original-photo runs gave identical decisions: engine 3.724-4.052 seconds, end-to-end overlay/export 6.877-7.442 seconds, median 7.255 seconds and descriptive p95 7.423 seconds. Release ZIP CRC and report/CSV checks passed. Three repeats of one scene cannot establish production p95 or generalization. Older timing outliers remain in audit/development history.
+
+LIMITATIONS AND RELEASE DECISION
+The planned false-alarm and observable coverage targets are met on these provisional labels. The recall target is NOT met: the two TestCase2 empty holes remain review cases, although they are not falsely reported present. Independent real-data landmark accuracy has not been measured. Small/fragmented surfaces may be filtered as unobservable, and unknown lighting/viewpoints can fail. This is an assisted inspection demonstration and a measurable improvement, not a claim of full automatic assignment correctness or guaranteed hiring selection.
+
+Physical location/dimension metrology remains an architecture proposal. No external repository, hosted live service or assignment submission was created. The tested local app, CLI, source, labels, reports and evidence are the delivery.

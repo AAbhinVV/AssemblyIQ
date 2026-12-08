@@ -1,0 +1,6 @@
+numpy>=2.0,<3
+opencv-python-headless>=4.10,<6
+Pillow>=11,<14
+streamlit>=1.40,<2
+pandas>=2.2,<4
+streamlit-image-coordinates==0.4.1

@@ -1,0 +1,289 @@
+{
+  "parts": [
+    {
+      "part": "Side cover 2 [stencil 1]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Side cover-1 [stencil 2]",
+      "status": "Needs review",
+      "evidence_score": 0.4613,
+      "coverage": 1.0,
+      "expected_edge_pixels": 1862,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Large_washer-2 [stencil 3]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Large_washer-3 [stencil 4]",
+      "status": "Needs review",
+      "evidence_score": 0.525,
+      "coverage": 1.0,
+      "expected_edge_pixels": 80,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Large_washer-4 [stencil 5]",
+      "status": "Missing candidate",
+      "evidence_score": 0.2159,
+      "coverage": 1.0,
+      "expected_edge_pixels": 88,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "Large_washer-5 [stencil 6]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Large_washer-1 [stencil 7]",
+      "status": "Present",
+      "evidence_score": 0.7119,
+      "coverage": 1.0,
+      "expected_edge_pixels": 118,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "Small_Washer_2 [stencil 8]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1383,
+      "coverage": 1.0,
+      "expected_edge_pixels": 2089,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "Small_Washer_1 [stencil 9]",
+      "status": "Needs review",
+      "evidence_score": 0.4216,
+      "coverage": 1.0,
+      "expected_edge_pixels": 714,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Nuts_M10_5 [stencil 10]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Nuts_M10_4 [stencil 11]",
+      "status": "Needs review",
+      "evidence_score": 0.614,
+      "coverage": 1.0,
+      "expected_edge_pixels": 57,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Nuts_M10_3 [stencil 12]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Nuts_M10_2 [stencil 13]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Nuts_M10_1 [stencil 14]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1754,
+      "coverage": 1.0,
+      "expected_edge_pixels": 114,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "Bolts_M10_5 [stencil 15]",
+      "status": "Needs review",
+      "evidence_score": 0.5274,
+      "coverage": 1.0,
+      "expected_edge_pixels": 838,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Bolts_M10_4 [stencil 16]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1668,
+      "coverage": 1.0,
+      "expected_edge_pixels": 2500,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "Bolts_M10_3 [stencil 17]",
+      "status": "Needs review",
+      "evidence_score": 1.0,
+      "coverage": 1.0,
+      "expected_edge_pixels": 3,
+      "reason": "Insufficient internal CAD features"
+    },
+    {
+      "part": "Bolts_M10_2 [stencil 18]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Bolts_M10_1 [stencil 19]",
+      "status": "Needs review",
+      "evidence_score": 0.4448,
+      "coverage": 1.0,
+      "expected_edge_pixels": 344,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Nuts_M8_6 [stencil 20]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Nuts_M8_5 [stencil 21]",
+      "status": "Needs review",
+      "evidence_score": 0.5673,
+      "coverage": 1.0,
+      "expected_edge_pixels": 208,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Nuts_M8_4 [stencil 22]",
+      "status": "Present",
+      "evidence_score": 0.6367,
+      "coverage": 1.0,
+      "expected_edge_pixels": 278,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "Nuts_M8_3 [stencil 23]",
+      "status": "Needs review",
+      "evidence_score": 0.2881,
+      "coverage": 1.0,
+      "expected_edge_pixels": 243,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Nuts_M8_2 [stencil 24]",
+      "status": "Missing candidate",
+      "evidence_score": 0.14,
+      "coverage": 1.0,
+      "expected_edge_pixels": 2057,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    },
+    {
+      "part": "Nuts_M8_1 [stencil 25]",
+      "status": "Present",
+      "evidence_score": 0.8333,
+      "coverage": 1.0,
+      "expected_edge_pixels": 42,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "Bolts_M8_6 [stencil 26]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Bolts_M8_5 [stencil 27]",
+      "status": "Needs review",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "Not visible in reference mask; presence cannot be inferred"
+    },
+    {
+      "part": "Bolts_M8_4 [stencil 28]",
+      "status": "Needs review",
+      "evidence_score": 0.5656,
+      "coverage": 1.0,
+      "expected_edge_pixels": 686,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Bolts_M8_3 [stencil 29]",
+      "status": "Present",
+      "evidence_score": 0.6693,
+      "coverage": 1.0,
+      "expected_edge_pixels": 753,
+      "reason": "Strong internal edge correspondence"
+    },
+    {
+      "part": "Bolts_M8_2 [stencil 30]",
+      "status": "Needs review",
+      "evidence_score": 0.3674,
+      "coverage": 1.0,
+      "expected_edge_pixels": 558,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Bolts_M8_1 [stencil 31]",
+      "status": "Needs review",
+      "evidence_score": 0.2677,
+      "coverage": 1.0,
+      "expected_edge_pixels": 691,
+      "reason": "Ambiguous edge evidence"
+    },
+    {
+      "part": "Box [stencil 32]",
+      "status": "Missing candidate",
+      "evidence_score": 0.1838,
+      "coverage": 1.0,
+      "expected_edge_pixels": 7548,
+      "reason": "Low correspondence; confirm lighting and occlusion"
+    }
+  ],
+  "alignment": {
+    "method": "Local affine edge registration",
+    "quality": "Local edge ECC correlation 0.472; verify overlay and depth parallax",
+    "photo_to_cad": [
+      [
+        0.9996640494767373,
+        -0.0018166475507653778,
+        4.282315236980376
+      ],
+      [
+        0.004590174441928311,
+        0.9445701562268658,
+        53.87951874454128
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "runtime_seconds": 4.803,
+  "thresholds": {
+    "missing": 0.22,
+    "present": 0.62,
+    "tolerance": 4
+  },
+  "registration_assumption": "Automatic registration; visual confirmation required",
+  "input": "data\\TestCase2\\BG_00.png"
+}

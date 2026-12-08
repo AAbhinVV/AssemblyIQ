@@ -1,0 +1,675 @@
+{
+  "processing_version": "2.0-shape",
+  "parts": [
+    {
+      "part": "side_cover [stencil 1]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "box [stencil 2]",
+      "status": "Present",
+      "evidence_score": 0.6309,
+      "coverage": 1.0,
+      "expected_edge_pixels": 2000,
+      "reason": "Component shape and photographed boundaries agree",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5985,
+      "edge_support": 0.7065,
+      "contrast": 41.0,
+      "contrast_ratio": 0.9535,
+      "local_offset": [
+        -2.52,
+        7.5600000000000005
+      ],
+      "alignment_support": 0.6309,
+      "feature_count": 2000
+    },
+    {
+      "part": "slanted_plate [stencil 3]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "small_washer_2 [stencil 4]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "small_washer_1 [stencil 5]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "large_washer_5 [stencil 6]",
+      "status": "Needs review",
+      "evidence_score": 0.5803,
+      "coverage": 1.0,
+      "expected_edge_pixels": 406,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5493,
+      "edge_support": 0.6527,
+      "contrast": 13.0,
+      "contrast_ratio": 1.0,
+      "local_offset": [
+        -5.04,
+        5.04
+      ],
+      "alignment_support": 0.5803,
+      "feature_count": 406
+    },
+    {
+      "part": "large_washer_4 [stencil 7]",
+      "status": "Needs review",
+      "evidence_score": 0.491,
+      "coverage": 1.0,
+      "expected_edge_pixels": 725,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.4662,
+      "edge_support": 0.549,
+      "contrast": 10.0,
+      "contrast_ratio": 1.0,
+      "local_offset": [
+        -5.04,
+        5.04
+      ],
+      "alignment_support": 0.491,
+      "feature_count": 725
+    },
+    {
+      "part": "large_washer_3 [stencil 8]",
+      "status": "Needs review",
+      "evidence_score": 0.5729,
+      "coverage": 1.0,
+      "expected_edge_pixels": 413,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5424,
+      "edge_support": 0.6441,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        -2.52,
+        2.52
+      ],
+      "alignment_support": 0.5729,
+      "feature_count": 413
+    },
+    {
+      "part": "large_washer_2 [stencil 9]",
+      "status": "Needs review",
+      "evidence_score": 0.5113,
+      "coverage": 1.0,
+      "expected_edge_pixels": 513,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.4873,
+      "edge_support": 0.5673,
+      "contrast": 7.0,
+      "contrast_ratio": 0.5833,
+      "local_offset": [
+        -5.04,
+        5.04
+      ],
+      "alignment_support": 0.5113,
+      "feature_count": 513
+    },
+    {
+      "part": "large_washer_1 [stencil 10]",
+      "status": "Needs review",
+      "evidence_score": 0.5918,
+      "coverage": 1.0,
+      "expected_edge_pixels": 669,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5635,
+      "edge_support": 0.6577,
+      "contrast": 3.0,
+      "contrast_ratio": 0.375,
+      "local_offset": [
+        5.04,
+        5.04
+      ],
+      "alignment_support": 0.5918,
+      "feature_count": 669
+    },
+    {
+      "part": "M10_nuts_5 [stencil 11]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M10_nuts_4 [stencil 12]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M10_nuts_3 [stencil 13]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M10_nuts_2 [stencil 14]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M10_nuts_1 [stencil 15]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M8_nuts_3 [stencil 16]",
+      "status": "Needs review",
+      "evidence_score": 0.4497,
+      "coverage": 1.0,
+      "expected_edge_pixels": 151,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.404,
+      "edge_support": 0.5563,
+      "contrast": 44.5,
+      "contrast_ratio": 1.0,
+      "local_offset": [
+        0.0,
+        -2.52
+      ],
+      "alignment_support": 0.4497,
+      "feature_count": 151
+    },
+    {
+      "part": "M8_nuts_6 [stencil 17]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M8_nuts_5 [stencil 18]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M8_nuts_4 [stencil 19]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M8_nuts_1 [stencil 20]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "M8_nuts_2 [stencil 21]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+      "status": "Needs review",
+      "evidence_score": 0.5558,
+      "coverage": 1.0,
+      "expected_edge_pixels": 258,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5116,
+      "edge_support": 0.6589,
+      "contrast": 7.0,
+      "contrast_ratio": 0.2917,
+      "local_offset": [
+        0.0,
+        2.52
+      ],
+      "alignment_support": 0.5558,
+      "feature_count": 258
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+      "status": "Needs review",
+      "evidence_score": 0.5655,
+      "coverage": 1.0,
+      "expected_edge_pixels": 281,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5196,
+      "edge_support": 0.6726,
+      "contrast": 24.0,
+      "contrast_ratio": 0.75,
+      "local_offset": [
+        -2.52,
+        2.52
+      ],
+      "alignment_support": 0.5655,
+      "feature_count": 281
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+      "status": "Needs review",
+      "evidence_score": 0.5647,
+      "coverage": 1.0,
+      "expected_edge_pixels": 323,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.5201,
+      "edge_support": 0.6687,
+      "contrast": 11.0,
+      "contrast_ratio": 0.3667,
+      "local_offset": [
+        -2.52,
+        -5.04
+      ],
+      "alignment_support": 0.5647,
+      "feature_count": 323
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+      "status": "Needs review",
+      "evidence_score": 0.5095,
+      "coverage": 1.0,
+      "expected_edge_pixels": 317,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.4574,
+      "edge_support": 0.6309,
+      "contrast": 4.0,
+      "contrast_ratio": 0.1333,
+      "local_offset": [
+        -5.04,
+        -5.04
+      ],
+      "alignment_support": 0.5095,
+      "feature_count": 317
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+      "status": "Needs review",
+      "evidence_score": 0.4967,
+      "coverage": 1.0,
+      "expected_edge_pixels": 246,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.4553,
+      "edge_support": 0.5935,
+      "contrast": 13.0,
+      "contrast_ratio": 0.4194,
+      "local_offset": [
+        -2.52,
+        2.52
+      ],
+      "alignment_support": 0.4967,
+      "feature_count": 246
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+      "status": "Present",
+      "evidence_score": 0.7008,
+      "coverage": 1.0,
+      "expected_edge_pixels": 128,
+      "reason": "Component shape and photographed boundaries agree",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.6094,
+      "edge_support": 0.9141,
+      "contrast": 24.5,
+      "contrast_ratio": 1.0,
+      "local_offset": [
+        2.52,
+        2.52
+      ],
+      "alignment_support": 0.7008,
+      "feature_count": 128
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+      "status": "Unobservable",
+      "evidence_score": 0.0,
+      "coverage": 0.0,
+      "expected_edge_pixels": 0,
+      "reason": "No coherent visible region after stencil noise filtering",
+      "visibility": "Unobservable",
+      "shape_support": 0.0,
+      "edge_support": 0.0,
+      "contrast": 0.0,
+      "contrast_ratio": 0.0,
+      "local_offset": [
+        0,
+        0
+      ],
+      "alignment_support": 0.0,
+      "feature_count": 0,
+      "visible": false
+    },
+    {
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+      "status": "Needs review",
+      "evidence_score": 0.5025,
+      "coverage": 1.0,
+      "expected_edge_pixels": 159,
+      "reason": "Ambiguous edge evidence",
+      "visibility": "Visible",
+      "visible": true,
+      "shape_support": 0.4403,
+      "edge_support": 0.6478,
+      "contrast": 45.0,
+      "contrast_ratio": 1.0,
+      "local_offset": [
+        -2.52,
+        2.52
+      ],
+      "alignment_support": 0.5025,
+      "feature_count": 159
+    }
+  ],
+  "alignment": {
+    "method": "Local affine edge registration",
+    "quality": "Local edge ECC correlation 0.537; verify overlay and depth parallax",
+    "photo_to_cad": [
+      [
+        0.9934056229014537,
+        3.097733136329651e-06,
+        15.182085741044403
+      ],
+      [
+        0.005593997587231049,
+        0.9912030779926668,
+        1.9836251101497455
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "landmark_error_pixels": null
+  },
+  "runtime_seconds": 14.898,
+  "thresholds": {
+    "missing": 0.22,
+    "present": 0.62,
+    "tolerance": 4,
+    "processing_max_width": 1600
+  },
+  "source": "User dataset"
+}

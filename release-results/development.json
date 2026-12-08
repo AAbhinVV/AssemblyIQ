@@ -1,0 +1,124 @@
+[
+  {
+    "input": "data\\BG_00.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 13,
+      "Needs review": 1
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": null,
+      "missing_f1": null,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.07142857142857142,
+      "decision_coverage": 0.9285714285714286
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 8,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": null,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.5714285714285714,
+      "review_rate": 0.35714285714285715,
+      "decision_coverage": 0.6428571428571429
+    },
+    "engine_seconds": 15.455,
+    "end_to_end_seconds": 21.091
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 12,
+      "Missing candidate": 2
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 2,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 1.0,
+      "missing_recall": 1.0,
+      "missing_f1": 1.0,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.0,
+      "decision_coverage": 1.0
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 2,
+      "missing_fp": 9,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.18181818181818182,
+      "missing_recall": 1.0,
+      "missing_f1": 0.3076923076923077,
+      "false_missing_rate": 0.75,
+      "review_rate": 0.14285714285714285,
+      "decision_coverage": 0.8571428571428571
+    },
+    "engine_seconds": 15.73,
+    "end_to_end_seconds": 21.319
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 14
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": null,
+      "missing_f1": null,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.0,
+      "decision_coverage": 1.0
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 10,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": null,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.7142857142857143,
+      "review_rate": 0.21428571428571427,
+      "decision_coverage": 0.7857142857142857
+    },
+    "engine_seconds": 1129.414,
+    "end_to_end_seconds": 1133.712
+  }
+]

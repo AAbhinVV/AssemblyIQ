@@ -1,0 +1,12 @@
+AssemblyIQ v2 demonstration (approximately 3 minutes)
+
+1. Explain the four assignment inputs: photograph, CAD render, part mask and JSON names/stencil values.
+2. In the local application choose Local dataset, data/FG_00.png and data/BG_00_TestImage.png. Use Automatic features, no optional photo reference, default thresholds, then Run inspection.
+3. Show the two red missing candidates at the upper-right fastener region. They correspond to separate washer and bolt-head entries. Select their names under Component evidence to inspect both crops.
+4. Explain the 18 Unobservable entries: the mapping lists parts whose visible stencil surface is absent or incoherent in this view. They are not assumed missing. Show one review case and the evidence breakdown.
+5. Toggle the registration blend, explain that pose error can invalidate component comparisons, and show the Alignment tab's manual fallback and independent validation landmarks.
+6. Show human review and export. Reviewer decisions persist locally and remain separate from algorithm predictions.
+7. Open Annotations & metrics. State the measured result precisely: provisional labels, 2/2 missing alerts correct, 2/4 labeled missing instances detected, zero false missing alerts on the labeled present instances. Only five related photographs were evaluated.
+8. Show TestCase2 results and explain the two empty holes remain review, so recall is 50%. Do not describe the assignment as perfectly solved.
+9. Show Architecture: calibration, scale, pose and uncertainty are required for dimensions. This is the requested high-level design, not a claim of working physical metrology.
+10. Close with the README run commands and packaged evidence. The app is reproducible locally; no external live hosting or hiring outcome is claimed.

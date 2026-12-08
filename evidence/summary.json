@@ -1,0 +1,57 @@
+[
+  {
+    "input": "data\\BG_00.png",
+    "alignment": "Local affine edge registration",
+    "automatic_failed": false,
+    "counts": {
+      "Needs review": 12,
+      "Missing candidate": 18,
+      "Present": 2
+    },
+    "runtime_seconds": 9.623
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "alignment": "Local affine edge registration",
+    "automatic_failed": false,
+    "counts": {
+      "Needs review": 8,
+      "Missing candidate": 22,
+      "Present": 2
+    },
+    "runtime_seconds": 9.713
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "alignment": "Local affine edge registration",
+    "automatic_failed": false,
+    "counts": {
+      "Needs review": 11,
+      "Missing candidate": 20,
+      "Present": 1
+    },
+    "runtime_seconds": 9.707
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "alignment": "Local affine edge registration",
+    "automatic_failed": false,
+    "counts": {
+      "Needs review": 13,
+      "Missing candidate": 17,
+      "Present": 2
+    },
+    "runtime_seconds": 9.885
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "alignment": "Local affine edge registration",
+    "automatic_failed": false,
+    "counts": {
+      "Needs review": 22,
+      "Missing candidate": 6,
+      "Present": 4
+    },
+    "runtime_seconds": 4.803
+  }
+]

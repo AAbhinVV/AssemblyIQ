@@ -1,0 +1,59 @@
+AssemblyIQ functional and dataset audit
+
+VERDICT
+The application executes the tested workflows successfully. Automatic CAD-only presence detection is not reliable enough for an accuracy claim or unattended inspection. Complete-photo-reference mode is more promising but adds an input beyond the core assignment and still requires verified completeness and human-labeled evaluation.
+
+SOFTWARE CHECKS
+- Existing automated suite: 7/7 tests passed on this audit.
+- HTTP health endpoint: ok.
+- Browser: loaded application, ran synthetic example and observed 4 expected / 3 present / 1 missing candidate / 0 review.
+- Browser: selected local dataset, ran original BG_00.png and observed 32 expected / 2 present / 18 missing candidates / 12 review. No displayed inspection error.
+- Browser: changing the input displayed a stale-results warning before rerunning.
+- Fresh batch: 9/9 engine runs completed, each with 32 unique named part records and bounded scores.
+- Export checks: 9/9 passed ZIP CRC, report JSON round-trip, CSV row count, and full-resolution overlay dimensions. These programmatic checks do not prove visual correctness or test every browser download/upload interaction.
+
+DATASET RESULTS: PRESENT / MISSING CANDIDATE / REVIEW
+CAD-only:
+ BG_00.png                 2 / 18 / 12
+ BG_00_TestImage.png       2 / 22 / 8
+ BG_00_TestImage2.png      1 / 20 / 11
+ BG_00_TestImage3.png      2 / 17 / 13
+ TestCase2/BG_00.png       4 / 6 / 22
+Complete-photo-reference experiment (BG_00.png assumed complete):
+ BG_00.png                24 / 0 / 8
+ BG_00_TestImage.png      19 / 2 / 11
+ BG_00_TestImage2.png     19 / 1 / 12
+ BG_00_TestImage3.png     23 / 0 / 9
+
+The reference-vs-itself run is a consistency check, not independent accuracy evidence. Edited image variants are correlated examples from one capture, not a diverse test set. Altered appearance is not automatically a missing component. Dataset filenames do not supply per-part truth labels.
+
+MEASURED METRICS
+ CAD-only: 5 completed runs, 160 part records, 41.25% review rate, 58.75% decision coverage. Median engine runtime 14.785 seconds.
+ Photo reference: 4 completed runs, 128 part records, 31.25% review rate, 68.75% decision coverage. Median engine runtime 18.844 seconds.
+ These groups differ (TestCase2 has no complete-photo reference), so aggregate rates are not a controlled accuracy comparison.
+ Most full audit paths took approximately 11-27 seconds, including processing and export checks. One reference-self run recorded 1206.778 seconds despite a 16.780-second engine time. Cause is unestablished; it remains in audit.json. A repeat full-resolution ZIP generation took 2.276 seconds. No production latency guarantee is justified.
+
+WHAT THE SCORE MEANS
+ Evidence score = fraction of reference-image edges inside the expanded component mask that have a photo edge within four CAD-coordinate pixels. Defaults: score <= 0.22 gives Missing candidate; score >= 0.62 gives Present; intermediate scores give Needs review. Less than 95% image coverage or fewer than 15 expected edge pixels also gives review. Scores are not calibrated confidence probabilities.
+
+ACCURACY METRICS REQUIRED NEXT
+- Missing precision = correctly detected missing components / all missing candidates. Measures false alarms.
+- Missing recall = correctly detected missing components / all truly missing observable components. Review cases with missing truth count as misses.
+- Missing F1 = harmonic mean of precision and recall.
+- False missing rate on present components = present components flagged missing / all labeled present components.
+- Review rate and decision coverage, with hidden/unobservable components reported separately.
+- Registration landmark error in pixels on independently annotated correspondences, by visible plane. A returned affine transform or ECC correlation is not proof of correct alignment.
+- End-to-end median and p95 latency over repeated runs, plus crash/error rate and export success.
+
+Actual dataset precision, recall, F1 and registration landmark error are UNMEASURED. No independent per-part ground truth was supplied or fully annotated in this audit. It would be misleading to turn prediction counts or test pass rate into an accuracy percentage.
+
+RELEASE BASIS
+Functional demonstration: supported by passing tests, browser smoke test, dataset execution and export checks.
+Accurate assignment solution: not yet supported. CAD-only results over-flag missing components and need algorithm improvement, reviewed registration and per-part labels. A complete-photo reference may be offered as an enhancement, but cannot replace validating the required CAD-only path.
+Before making a selection/submission claim: manually label observable parts, establish tolerance/acceptance targets, evaluate without tuning on those same examples, and inspect overlays. Five related images cannot establish factory generalization or guarantee hiring selection.
+
+REPRODUCE
+ python -m pytest -q
+ python audit_testing.py
+ python metrics.py <inspection-report.json> <labels.csv>
+Raw current-run records: audit.json. Aggregate counts: summary.json. Per-run prediction JSON files are in this directory. No detector thresholds or implementation were changed during this testing turn.

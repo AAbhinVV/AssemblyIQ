@@ -1,0 +1,208 @@
+[
+  {
+    "input": "data\\BG_00.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 13,
+      "Needs review": 1
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": null,
+      "missing_f1": null,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.07142857142857142,
+      "decision_coverage": 0.9285714285714286
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 8,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": null,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.5714285714285714,
+      "review_rate": 0.35714285714285715,
+      "decision_coverage": 0.6428571428571429
+    },
+    "engine_seconds": 3.496,
+    "end_to_end_seconds": 6.989
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 10,
+      "Needs review": 2,
+      "Missing candidate": 2
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 2,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 1.0,
+      "missing_recall": 1.0,
+      "missing_f1": 1.0,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.14285714285714285,
+      "decision_coverage": 0.8571428571428571
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 2,
+      "missing_fp": 9,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.18181818181818182,
+      "missing_recall": 1.0,
+      "missing_f1": 0.3076923076923077,
+      "false_missing_rate": 0.75,
+      "review_rate": 0.14285714285714285,
+      "decision_coverage": 0.8571428571428571
+    },
+    "engine_seconds": 3.616,
+    "end_to_end_seconds": 7.086
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "phase": "development",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 12,
+      "Needs review": 2
+    },
+    "v2": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": null,
+      "missing_f1": null,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.14285714285714285,
+      "decision_coverage": 0.8571428571428571
+    },
+    "baseline": {
+      "labeled_observable_parts": 14,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 10,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": null,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.7142857142857143,
+      "review_rate": 0.21428571428571427,
+      "decision_coverage": 0.7857142857142857
+    },
+    "engine_seconds": 3.444,
+    "end_to_end_seconds": 6.839
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "phase": "regression",
+    "counts": {
+      "Unobservable": 18,
+      "Present": 11,
+      "Needs review": 3
+    },
+    "v2": {
+      "labeled_observable_parts": 13,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 1,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": null,
+      "missing_f1": null,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.15384615384615385,
+      "decision_coverage": 0.8461538461538461
+    },
+    "baseline": {
+      "labeled_observable_parts": 13,
+      "unobservable_labels": 18,
+      "ambiguous_labels": 1,
+      "missing_tp": 0,
+      "missing_fp": 7,
+      "missing_fn_including_review": 0,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": null,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.5384615384615384,
+      "review_rate": 0.38461538461538464,
+      "decision_coverage": 0.6153846153846154
+    },
+    "engine_seconds": 3.299,
+    "end_to_end_seconds": 6.669
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "phase": "second-scene evaluation",
+    "counts": {
+      "Unobservable": 24,
+      "Present": 4,
+      "Needs review": 4
+    },
+    "v2": {
+      "labeled_observable_parts": 8,
+      "unobservable_labels": 24,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 0,
+      "missing_fn_including_review": 2,
+      "false_present_on_missing": 0,
+      "missing_precision": null,
+      "missing_recall": 0.0,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.0,
+      "review_rate": 0.5,
+      "decision_coverage": 0.5
+    },
+    "baseline": {
+      "labeled_observable_parts": 8,
+      "unobservable_labels": 24,
+      "ambiguous_labels": 0,
+      "missing_tp": 0,
+      "missing_fp": 1,
+      "missing_fn_including_review": 2,
+      "false_present_on_missing": 0,
+      "missing_precision": 0.0,
+      "missing_recall": 0.0,
+      "missing_f1": 0.0,
+      "false_missing_rate": 0.16666666666666666,
+      "review_rate": 0.75,
+      "decision_coverage": 0.25
+    },
+    "engine_seconds": 2.562,
+    "end_to_end_seconds": 4.699
+  }
+]

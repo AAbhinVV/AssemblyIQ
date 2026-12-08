@@ -1,0 +1,27 @@
+{
+  "repeats": 3,
+  "consistent": true,
+  "runs": [
+    {
+      "engine_seconds": 4.052,
+      "overlay_export_seconds": 3.387,
+      "end_to_end_seconds": 7.442,
+      "export_bytes": 9205338
+    },
+    {
+      "engine_seconds": 4.012,
+      "overlay_export_seconds": 3.222,
+      "end_to_end_seconds": 7.255,
+      "export_bytes": 9205338
+    },
+    {
+      "engine_seconds": 3.724,
+      "overlay_export_seconds": 3.133,
+      "end_to_end_seconds": 6.877,
+      "export_bytes": 9205340
+    }
+  ],
+  "median_seconds": 7.255,
+  "p95_seconds": 7.4233,
+  "note": "Three repeats of one scene only; p95 is descriptive, not a production latency estimate"
+}

@@ -1,0 +1,1442 @@
+[
+  {
+    "input": "data\\BG_00.png",
+    "part": "side_cover [stencil 1]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "box [stencil 2]",
+    "pixels": 2672128,
+    "bbox": [
+      1255,
+      193,
+      3074,
+      2120
+    ],
+    "centroid": [
+      2131.053796075637,
+      1139.1845169842163
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "slanted_plate [stencil 3]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "small_washer_2 [stencil 4]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "small_washer_1 [stencil 5]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "large_washer_5 [stencil 6]",
+    "pixels": 13900,
+    "bbox": [
+      1518,
+      1897,
+      1751,
+      2055
+    ],
+    "centroid": [
+      1634.0702158273382,
+      1958.5278417266188
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "large_washer_4 [stencil 7]",
+    "pixels": 25265,
+    "bbox": [
+      1405,
+      919,
+      1689,
+      1176
+    ],
+    "centroid": [
+      1549.9739956461508,
+      1019.3425687710271
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "large_washer_3 [stencil 8]",
+    "pixels": 12519,
+    "bbox": [
+      2553,
+      1851,
+      2782,
+      2023
+    ],
+    "centroid": [
+      2657.662353223101,
+      1909.0723699976036
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "large_washer_2 [stencil 9]",
+    "pixels": 17053,
+    "bbox": [
+      2040,
+      1433,
+      2291,
+      1640
+    ],
+    "centroid": [
+      2158.8991379815866,
+      1506.4705916847477
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "large_washer_1 [stencil 10]",
+    "pixels": 23389,
+    "bbox": [
+      2658,
+      879,
+      2935,
+      1134
+    ],
+    "centroid": [
+      2781.6289281286076,
+      978.578947368421
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M10_nuts_5 [stencil 11]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M10_nuts_4 [stencil 12]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M10_nuts_3 [stencil 13]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M10_nuts_2 [stencil 14]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M10_nuts_1 [stencil 15]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_3 [stencil 16]",
+    "pixels": 6476,
+    "bbox": [
+      2577,
+      634,
+      2648,
+      745
+    ],
+    "centroid": [
+      2614.814854848672,
+      688.7076899320568
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_6 [stencil 17]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_5 [stencil 18]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_4 [stencil 19]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_1 [stencil 20]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "M8_nuts_2 [stencil 21]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+    "pixels": 20255,
+    "bbox": [
+      2590,
+      1884,
+      2762,
+      2042
+    ],
+    "centroid": [
+      2674.700913354727,
+      1963.2139718588003
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+    "pixels": 24809,
+    "bbox": [
+      2080,
+      1471,
+      2259,
+      1653
+    ],
+    "centroid": [
+      2168.7461002055707,
+      1562.6267080494981
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+    "pixels": 30682,
+    "bbox": [
+      2699,
+      931,
+      2916,
+      1124
+    ],
+    "centroid": [
+      2807.010820676618,
+      1027.2762205853594
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+    "pixels": 31493,
+    "bbox": [
+      1450,
+      962,
+      1641,
+      1175
+    ],
+    "centroid": [
+      1544.7533420125108,
+      1069.28136411266
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+    "pixels": 20102,
+    "bbox": [
+      1555,
+      1931,
+      1712,
+      2091
+    ],
+    "centroid": [
+      1633.1832156004377,
+      2011.6139687593275
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+    "pixels": 3107,
+    "bbox": [
+      1244,
+      889,
+      1280,
+      1020
+    ],
+    "centroid": [
+      1258.6475700032186,
+      958.7885420019311
+    ]
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+    "pixels": 5553,
+    "bbox": [
+      2494,
+      660,
+      2591,
+      723
+    ],
+    "centroid": [
+      2542.434539888349,
+      691.1737799387719
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "side_cover [stencil 1]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "box [stencil 2]",
+    "pixels": 2672128,
+    "bbox": [
+      1255,
+      193,
+      3074,
+      2120
+    ],
+    "centroid": [
+      2131.053796075637,
+      1139.1845169842163
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "slanted_plate [stencil 3]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "small_washer_2 [stencil 4]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "small_washer_1 [stencil 5]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "large_washer_5 [stencil 6]",
+    "pixels": 13900,
+    "bbox": [
+      1518,
+      1897,
+      1751,
+      2055
+    ],
+    "centroid": [
+      1634.0702158273382,
+      1958.5278417266188
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "large_washer_4 [stencil 7]",
+    "pixels": 25265,
+    "bbox": [
+      1405,
+      919,
+      1689,
+      1176
+    ],
+    "centroid": [
+      1549.9739956461508,
+      1019.3425687710271
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "large_washer_3 [stencil 8]",
+    "pixels": 12519,
+    "bbox": [
+      2553,
+      1851,
+      2782,
+      2023
+    ],
+    "centroid": [
+      2657.662353223101,
+      1909.0723699976036
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "large_washer_2 [stencil 9]",
+    "pixels": 17053,
+    "bbox": [
+      2040,
+      1433,
+      2291,
+      1640
+    ],
+    "centroid": [
+      2158.8991379815866,
+      1506.4705916847477
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "large_washer_1 [stencil 10]",
+    "pixels": 23389,
+    "bbox": [
+      2658,
+      879,
+      2935,
+      1134
+    ],
+    "centroid": [
+      2781.6289281286076,
+      978.578947368421
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M10_nuts_5 [stencil 11]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M10_nuts_4 [stencil 12]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M10_nuts_3 [stencil 13]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M10_nuts_2 [stencil 14]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M10_nuts_1 [stencil 15]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_3 [stencil 16]",
+    "pixels": 6476,
+    "bbox": [
+      2577,
+      634,
+      2648,
+      745
+    ],
+    "centroid": [
+      2614.814854848672,
+      688.7076899320568
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_6 [stencil 17]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_5 [stencil 18]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_4 [stencil 19]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_1 [stencil 20]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "M8_nuts_2 [stencil 21]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+    "pixels": 20255,
+    "bbox": [
+      2590,
+      1884,
+      2762,
+      2042
+    ],
+    "centroid": [
+      2674.700913354727,
+      1963.2139718588003
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+    "pixels": 24809,
+    "bbox": [
+      2080,
+      1471,
+      2259,
+      1653
+    ],
+    "centroid": [
+      2168.7461002055707,
+      1562.6267080494981
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+    "pixels": 30682,
+    "bbox": [
+      2699,
+      931,
+      2916,
+      1124
+    ],
+    "centroid": [
+      2807.010820676618,
+      1027.2762205853594
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+    "pixels": 31493,
+    "bbox": [
+      1450,
+      962,
+      1641,
+      1175
+    ],
+    "centroid": [
+      1544.7533420125108,
+      1069.28136411266
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+    "pixels": 20102,
+    "bbox": [
+      1555,
+      1931,
+      1712,
+      2091
+    ],
+    "centroid": [
+      1633.1832156004377,
+      2011.6139687593275
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+    "pixels": 3107,
+    "bbox": [
+      1244,
+      889,
+      1280,
+      1020
+    ],
+    "centroid": [
+      1258.6475700032186,
+      958.7885420019311
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+    "pixels": 5553,
+    "bbox": [
+      2494,
+      660,
+      2591,
+      723
+    ],
+    "centroid": [
+      2542.434539888349,
+      691.1737799387719
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "side_cover [stencil 1]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "box [stencil 2]",
+    "pixels": 2672128,
+    "bbox": [
+      1255,
+      193,
+      3074,
+      2120
+    ],
+    "centroid": [
+      2131.053796075637,
+      1139.1845169842163
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "slanted_plate [stencil 3]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "small_washer_2 [stencil 4]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "small_washer_1 [stencil 5]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "large_washer_5 [stencil 6]",
+    "pixels": 13900,
+    "bbox": [
+      1518,
+      1897,
+      1751,
+      2055
+    ],
+    "centroid": [
+      1634.0702158273382,
+      1958.5278417266188
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "large_washer_4 [stencil 7]",
+    "pixels": 25265,
+    "bbox": [
+      1405,
+      919,
+      1689,
+      1176
+    ],
+    "centroid": [
+      1549.9739956461508,
+      1019.3425687710271
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "large_washer_3 [stencil 8]",
+    "pixels": 12519,
+    "bbox": [
+      2553,
+      1851,
+      2782,
+      2023
+    ],
+    "centroid": [
+      2657.662353223101,
+      1909.0723699976036
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "large_washer_2 [stencil 9]",
+    "pixels": 17053,
+    "bbox": [
+      2040,
+      1433,
+      2291,
+      1640
+    ],
+    "centroid": [
+      2158.8991379815866,
+      1506.4705916847477
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "large_washer_1 [stencil 10]",
+    "pixels": 23389,
+    "bbox": [
+      2658,
+      879,
+      2935,
+      1134
+    ],
+    "centroid": [
+      2781.6289281286076,
+      978.578947368421
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M10_nuts_5 [stencil 11]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M10_nuts_4 [stencil 12]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M10_nuts_3 [stencil 13]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M10_nuts_2 [stencil 14]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M10_nuts_1 [stencil 15]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_3 [stencil 16]",
+    "pixels": 6476,
+    "bbox": [
+      2577,
+      634,
+      2648,
+      745
+    ],
+    "centroid": [
+      2614.814854848672,
+      688.7076899320568
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_6 [stencil 17]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_5 [stencil 18]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_4 [stencil 19]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_1 [stencil 20]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "M8_nuts_2 [stencil 21]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+    "pixels": 20255,
+    "bbox": [
+      2590,
+      1884,
+      2762,
+      2042
+    ],
+    "centroid": [
+      2674.700913354727,
+      1963.2139718588003
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+    "pixels": 24809,
+    "bbox": [
+      2080,
+      1471,
+      2259,
+      1653
+    ],
+    "centroid": [
+      2168.7461002055707,
+      1562.6267080494981
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+    "pixels": 30682,
+    "bbox": [
+      2699,
+      931,
+      2916,
+      1124
+    ],
+    "centroid": [
+      2807.010820676618,
+      1027.2762205853594
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+    "pixels": 31493,
+    "bbox": [
+      1450,
+      962,
+      1641,
+      1175
+    ],
+    "centroid": [
+      1544.7533420125108,
+      1069.28136411266
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+    "pixels": 20102,
+    "bbox": [
+      1555,
+      1931,
+      1712,
+      2091
+    ],
+    "centroid": [
+      1633.1832156004377,
+      2011.6139687593275
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+    "pixels": 3107,
+    "bbox": [
+      1244,
+      889,
+      1280,
+      1020
+    ],
+    "centroid": [
+      1258.6475700032186,
+      958.7885420019311
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage2.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+    "pixels": 5553,
+    "bbox": [
+      2494,
+      660,
+      2591,
+      723
+    ],
+    "centroid": [
+      2542.434539888349,
+      691.1737799387719
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "side_cover [stencil 1]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "box [stencil 2]",
+    "pixels": 2672128,
+    "bbox": [
+      1255,
+      193,
+      3074,
+      2120
+    ],
+    "centroid": [
+      2131.053796075637,
+      1139.1845169842163
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "slanted_plate [stencil 3]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "small_washer_2 [stencil 4]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "small_washer_1 [stencil 5]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "large_washer_5 [stencil 6]",
+    "pixels": 13900,
+    "bbox": [
+      1518,
+      1897,
+      1751,
+      2055
+    ],
+    "centroid": [
+      1634.0702158273382,
+      1958.5278417266188
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "large_washer_4 [stencil 7]",
+    "pixels": 25265,
+    "bbox": [
+      1405,
+      919,
+      1689,
+      1176
+    ],
+    "centroid": [
+      1549.9739956461508,
+      1019.3425687710271
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "large_washer_3 [stencil 8]",
+    "pixels": 12519,
+    "bbox": [
+      2553,
+      1851,
+      2782,
+      2023
+    ],
+    "centroid": [
+      2657.662353223101,
+      1909.0723699976036
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "large_washer_2 [stencil 9]",
+    "pixels": 17053,
+    "bbox": [
+      2040,
+      1433,
+      2291,
+      1640
+    ],
+    "centroid": [
+      2158.8991379815866,
+      1506.4705916847477
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "large_washer_1 [stencil 10]",
+    "pixels": 23389,
+    "bbox": [
+      2658,
+      879,
+      2935,
+      1134
+    ],
+    "centroid": [
+      2781.6289281286076,
+      978.578947368421
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M10_nuts_5 [stencil 11]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M10_nuts_4 [stencil 12]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M10_nuts_3 [stencil 13]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M10_nuts_2 [stencil 14]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M10_nuts_1 [stencil 15]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_3 [stencil 16]",
+    "pixels": 6476,
+    "bbox": [
+      2577,
+      634,
+      2648,
+      745
+    ],
+    "centroid": [
+      2614.814854848672,
+      688.7076899320568
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_6 [stencil 17]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_5 [stencil 18]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_4 [stencil 19]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_1 [stencil 20]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "M8_nuts_2 [stencil 21]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.019 [stencil 22]",
+    "pixels": 20255,
+    "bbox": [
+      2590,
+      1884,
+      2762,
+      2042
+    ],
+    "centroid": [
+      2674.700913354727,
+      1963.2139718588003
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.020 [stencil 23]",
+    "pixels": 24809,
+    "bbox": [
+      2080,
+      1471,
+      2259,
+      1653
+    ],
+    "centroid": [
+      2168.7461002055707,
+      1562.6267080494981
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.021 [stencil 24]",
+    "pixels": 30682,
+    "bbox": [
+      2699,
+      931,
+      2916,
+      1124
+    ],
+    "centroid": [
+      2807.010820676618,
+      1027.2762205853594
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.017 [stencil 25]",
+    "pixels": 31493,
+    "bbox": [
+      1450,
+      962,
+      1641,
+      1175
+    ],
+    "centroid": [
+      1544.7533420125108,
+      1069.28136411266
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.018 [stencil 26]",
+    "pixels": 20102,
+    "bbox": [
+      1555,
+      1931,
+      1712,
+      2091
+    ],
+    "centroid": [
+      1633.1832156004377,
+      2011.6139687593275
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.003 [stencil 27]",
+    "pixels": 3107,
+    "bbox": [
+      1244,
+      889,
+      1280,
+      1020
+    ],
+    "centroid": [
+      1258.6475700032186,
+      958.7885420019311
+    ]
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.004 [stencil 28]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.001 [stencil 29]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.002 [stencil 30]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.027 [stencil 31]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\BG_00_TestImage3.png",
+    "part": "hex nut style 1 gradeab_iso-7_BRep_1.028 [stencil 32]",
+    "pixels": 5553,
+    "bbox": [
+      2494,
+      660,
+      2591,
+      723
+    ],
+    "centroid": [
+      2542.434539888349,
+      691.1737799387719
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Side cover 2 [stencil 1]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Side cover-1 [stencil 2]",
+    "pixels": 543868,
+    "bbox": [
+      1038,
+      622,
+      1915,
+      1320
+    ],
+    "centroid": [
+      1470.6115399324835,
+      968.4069847830724
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Large_washer-2 [stencil 3]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Large_washer-3 [stencil 4]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Large_washer-4 [stencil 5]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Large_washer-5 [stencil 6]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Large_washer-1 [stencil 7]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Small_Washer_2 [stencil 8]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Small_Washer_1 [stencil 9]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M10_5 [stencil 10]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M10_4 [stencil 11]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M10_3 [stencil 12]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M10_2 [stencil 13]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M10_1 [stencil 14]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M10_5 [stencil 15]",
+    "pixels": 4079,
+    "bbox": [
+      548,
+      1332,
+      585,
+      1468
+    ],
+    "centroid": [
+      566.6141211081148,
+      1403.2618288796273
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M10_4 [stencil 16]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M10_3 [stencil 17]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M10_2 [stencil 18]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M10_1 [stencil 19]",
+    "pixels": 4714,
+    "bbox": [
+      505,
+      413,
+      546,
+      559
+    ],
+    "centroid": [
+      525.2687738650827,
+      484.19007212558336
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_6 [stencil 20]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_5 [stencil 21]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_4 [stencil 22]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_3 [stencil 23]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_2 [stencil 24]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Nuts_M8_1 [stencil 25]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_6 [stencil 26]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_5 [stencil 27]",
+    "pixels": 0
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_4 [stencil 28]",
+    "pixels": 11897,
+    "bbox": [
+      1080,
+      1168,
+      1196,
+      1301
+    ],
+    "centroid": [
+      1137.7388417248046,
+      1234.072203076406
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_3 [stencil 29]",
+    "pixels": 11580,
+    "bbox": [
+      1753,
+      1164,
+      1872,
+      1295
+    ],
+    "centroid": [
+      1811.8119170984455,
+      1229.1636442141623
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_2 [stencil 30]",
+    "pixels": 12170,
+    "bbox": [
+      1073,
+      651,
+      1193,
+      786
+    ],
+    "centroid": [
+      1132.1392769104355,
+      718.2504519309778
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Bolts_M8_1 [stencil 31]",
+    "pixels": 12331,
+    "bbox": [
+      1767,
+      659,
+      1889,
+      792
+    ],
+    "centroid": [
+      1827.5770010542535,
+      724.7717946638553
+    ]
+  },
+  {
+    "input": "data\\TestCase2\\BG_00.png",
+    "part": "Box [stencil 32]",
+    "pixels": 1683405,
+    "bbox": [
+      535,
+      288,
+      2372,
+      1611
+    ],
+    "centroid": [
+      1429.0183146658112,
+      934.5797167051304
+    ]
+  }
+]
